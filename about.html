@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Judith's Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav>
+      <a class="brand" href="index.html">Judith</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero fade-in">
+      <h1>Judith Amaran</h1>
+      <p class="hero-tagline">Doctor • Sleep &amp; Circadian Medicine • Tech &amp; AI • Curious Mind</p>
+      <p class="lead">Exploring the intersection of health, technology and everyday life.</p>
+    </section>
+
+    <!-- Currently -->
+    <section class="fade-in delay-1">
+      <h2>Currently…</h2>
+      <ul class="currently-list">
+        <li><span class="emoji">📚</span> Studying Sleep &amp; Circadian Medicine</li>
+        <li><span class="emoji">💻</span> Working in Software QA</li>
+        <li><span class="emoji">🤖</span> Exploring AI &amp; Claude Code</li>
+        <li><span class="emoji">📈</span> Learning about long-term investing</li>
+        <li><span class="emoji">📍</span> Living in Lisbon</li>
+      </ul>
+    </section>
+
+    <!-- My journey -->
+    <section class="fade-in delay-2">
+      <h2>My journey</h2>
+      <p>Click a stage to read a little about it.</p>
+      <div class="timeline" id="timeline">
+        <button class="timeline-stage" data-story="It started in medical school — long nights, big ideas, and a growing fascination with how the body actually works.">
+          <span class="timeline-dot"></span>
+          <span>Medicine</span>
+        </button>
+        <button class="timeline-stage" data-story="I found my way into software through QA — testing products, breaking things on purpose, and learning to think in edge cases.">
+          <span class="timeline-dot"></span>
+          <span>Tech</span>
+        </button>
+        <button class="timeline-stage" data-story="Sleep pulled medicine and curiosity together — a master's in Sleep &amp; Circadian Medicine, and a new obsession with rhythms, rest, and recovery.">
+          <span class="timeline-dot"></span>
+          <span>Sleep Science</span>
+        </button>
+        <button class="timeline-stage" data-story="Now I'm exploring AI — how it can support clinical thinking, testing, and just about everything else I'm curious about.">
+          <span class="timeline-dot"></span>
+          <span>AI</span>
+        </button>
+      </div>
+      <p class="timeline-story" id="timeline-story">Click a stage above to see its story.</p>
+    </section>
+
+    <!-- Things I'm learning -->
+    <section class="fade-in delay-3">
+      <h2>Things I'm learning</h2>
+      <div class="learning-grid">
+        <div class="learning-card">
+          <span class="learning-icon">🧠</span>
+          <h3>Sleep &amp; Circadian Biology</h3>
+        </div>
+        <div class="learning-card">
+          <span class="learning-icon">🤖</span>
+          <h3>AI &amp; Claude Code</h3>
+        </div>
+        <div class="learning-card">
+          <span class="learning-icon">💻</span>
+          <h3>Software Testing</h3>
+        </div>
+        <div class="learning-card">
+          <span class="learning-icon">📊</span>
+          <h3>Investing &amp; ETFs</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beyond the CV -->
+    <section class="fade-in delay-3">
+      <h2>Beyond the CV ❤️</h2>
+      <p>Click an icon to see a favorite.</p>
+      <div class="beyond-grid" id="beyond-grid">
+        <button class="beyond-icon" data-favorite="Roses, always.">🌹<span>Flowers</span></button>
+        <button class="beyond-icon" data-favorite="I'm a sucker for a good romantic movie.">🎬<span>Movies</span></button>
+        <button class="beyond-icon" data-favorite="Spiderman — can always rewatch it.">🕷️<span>Anime</span></button>
+        <button class="beyond-icon" data-favorite="Rosé wine and fresh seafood — my perfect dinner.">🍷<span>Wine &amp; dinner</span></button>
+      </div>
+      <p class="beyond-reveal" id="beyond-reveal"></p>
+    </section>
+
+    <!-- Current obsession -->
+    <section class="fade-in delay-3">
+      <h2>Judith's current obsession</h2>
+      <div class="obsession-card">
+        <span class="obsession-badge">Right now</span>
+        <p class="obsession-text">Learning AI — deep in Claude Code and figuring out how AI fits into medicine, QA, and everyday life.</p>
+      </div>
+    </section>
+
+    <!-- Ask me about -->
+    <section class="fade-in delay-3">
+      <h2>Ask me about…</h2>
+      <div class="ask-pills">
+        <span class="pill">Sleep 💤</span>
+        <span class="pill">Medicine 🩺</span>
+        <span class="pill">AI 🤖</span>
+        <span class="pill">Software QA 💻</span>
+        <span class="pill">Investing 📈</span>
+        <span class="pill">Life in Lisbon 🇵🇹</span>
+        <span class="pill">Travel ✈️</span>
+      </div>
+    </section>
+
+    <!-- Guestbook -->
+    <section class="fade-in delay-3">
+      <h2>Guestbook 💌</h2>
+      <p>Leave Judith a little note.</p>
+      <form id="guestbook-form" class="guestbook-form">
+        <input type="text" id="guestbook-name" placeholder="Your name" required maxlength="40" />
+        <textarea id="guestbook-message" placeholder="Leave a note..." required maxlength="280" rows="3"></textarea>
+        <button type="submit">Sign the guestbook</button>
+      </form>
+      <div class="guestbook-entries" id="guestbook-entries"></div>
+    </section>
+
+    <h2>Elsewhere</h2>
+    <div class="links">
+      <a href="mailto:judithamaran127@gmail.com">Email</a>
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </main>
+
+  <footer>&copy; 2026 Judith. Built with plain HTML &amp; CSS.</footer>
+
+  <script src="about.js"></script>
+</body>
+</html>
