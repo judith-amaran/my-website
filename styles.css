@@ -168,6 +168,13 @@ a {
   margin: 0 0 0.9rem;
 }
 
+.project-card .project-date {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0 0 0.6rem;
+}
+
 .tag-row {
   display: flex;
   flex-wrap: wrap;
